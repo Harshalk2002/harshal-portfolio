@@ -28,9 +28,10 @@ const Navbar = () => {
       let element = elem as HTMLAnchorElement;
       element.addEventListener("click", (e) => {
         if (window.innerWidth > 1024) {
-          e.preventDefault();
           let elem = e.currentTarget as HTMLAnchorElement;
           let section = elem.getAttribute("data-href");
+          if (!section) return;
+          e.preventDefault();
           smoother.scrollTo(section, true, "top top");
         }
       });
@@ -56,6 +57,11 @@ const Navbar = () => {
           <li>
             <a data-href="#about" href="#about">
               <HoverLinks text="ABOUT" />
+            </a>
+          </li>
+          <li>
+            <a href="https://drive.google.com/file/d/195kQA2UMrkq_FFGRJN6kNm7kv9bVpO_u/view?usp=sharing" target="_blank" data-cursor="disable">
+              <HoverLinks text="RESUME" />
             </a>
           </li>
           <li>

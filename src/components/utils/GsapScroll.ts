@@ -21,7 +21,7 @@ export function setCharTimeline(
   const tl2 = gsap.timeline({
     scrollTrigger: {
       trigger: ".about-section",
-      start: "center 55%",
+      start: "bottom 70%",
       end: "bottom top",
       scrub: true,
       invalidateOnRefresh: true,
